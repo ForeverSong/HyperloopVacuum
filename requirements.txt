@@ -1,0 +1,5 @@
+numpy
+scipy
+matplotlib
+# for the GPU solver in code/gpu:
+# torch (a CUDA build)

@@ -1,0 +1,23 @@
+﻿smallest stable Kd at Kp = 40 kV/m (kV s/m), shell in vacuum
+
+1. number of stations of the local model (20 m) and refinement of the frequency grid
+    300 m/s:   N = 20, grid x1:  6.25   N = 40, grid x1:  6.25 (mean  6.25; point  8.25)   N = 80, grid x1:  6.25   N = 40, grid x4:  6.25 (mean  6.25; point  8.25)
+    575 m/s:   N = 20, grid x1:  8.50   N = 40, grid x1:  8.50 (mean  8.75; point 33.50)   N = 80, grid x1:  8.50   N = 40, grid x4:  8.50 (mean  8.75; point 33.50)
+    600 m/s:   N = 20, grid x1:  8.75   N = 40, grid x1:  8.75 (mean  9.25; point   nan)   N = 80, grid x1:  8.75   N = 40, grid x4:  8.75 (mean  9.25; point   nan)
+
+2. magnet length (mean-gap model): smallest stable Kd at Kp = 40 kV/m; '-' none up to 40 kV s/m
+   V (m/s)   point      1 m     2 m     3 m     5 m   7.5 m    10 m    15 m    20 m    30 m
+      300     8.25    8.00    8.00    8.00    7.75    7.50    7.25    6.75    6.25    8.75 
+      450     6.25    6.25    6.25    6.25    6.50    6.75    7.00    7.25    7.50    8.25 
+      500     5.50    5.50    5.75    5.75    6.25    6.75    7.25    7.50    7.75    8.25 
+      525     6.25    6.25    6.25    6.50    6.75    7.00    7.25    7.75    7.75    8.25 
+      550    13.75   12.50   11.50   10.75    9.75    9.00    8.50    8.00    8.00    8.25 
+      575    33.50   28.50   25.00   22.50   19.25   16.25   14.00   11.25    8.75    9.25 
+      600        -       -       -   39.25   37.50   31.00   24.50   16.50    9.25    8.50 
+      650        -       -       -       -       -       -       -   10.75    9.75    8.50 
+
+3. stable share of the window Kp 0-110 kV/m x Kd 0-60 kV s/m (111 x 61) and of the inset Kp 8-26 x Kd 0-4 (181 x 81)
+    300 m/s: point: window 0.758, inset 0.170   mean: window 0.766, inset 0.166   local: window 0.770, inset 0.166
+    500 m/s: point: window 0.787, inset 0.256   mean: window 0.751, inset 0.212   local: window 0.752, inset 0.214
+    600 m/s: point: window 0.001, inset 0.107   mean: window 0.729, inset 0.182   local: window 0.735, inset 0.182
+written C:\path\to\HyperloopVacuum\results_raw\distload\length_scan.csv and shares.csv

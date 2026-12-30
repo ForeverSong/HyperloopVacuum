@@ -1,0 +1,5 @@
+*.sh text eol=lf
+*.pkl binary
+*.npz binary
+*.vtk -text
+*.raw -text

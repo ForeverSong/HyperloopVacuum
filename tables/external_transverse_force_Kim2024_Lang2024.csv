@@ -1,0 +1,7 @@
+source,pod,blockage_ratio,eccentricity_ratio,Cl_M0.288,Cl_M0.576,Cl_M0.864,note
+Kim2024,blunt 3 m x 43 m,0.36,0.25,0.0050,0.0062,0.0034,read from Fig. 14b (markers; scale from the axis ticks; +-0.0003)
+Kim2024,blunt 3 m x 43 m,0.36,0.50,0.0104,0.0130,0.0083,
+Kim2024,blunt 3 m x 43 m,0.36,0.75,0.0151,0.0251,0.0186,
+Kim2024,streamlined 2.4 m x 20 m,0.31,0.46-0.8 (their estimates),-0.0160,0.0450,0.0362,sign at Mach 0.288 attributed to flow separation in the paper
+present (Euler M2),elliptic 1.634 m x 20 m,0.50,0.408,0.0477,0.0294,0.0248,"F0/p = 0.0871, 0.2145, 0.4079 m2 at 100, 200, 300 m/s (Mach 0.291, 0.583, 0.874 at 293.15 K); planform area 30.75 m2"
+Lang2024b zone split (Table II; Mach 1.1; beta 0.25; h = 0.1 d),nose +0.114,midsection -0.285,tail -0.360,net -0.530,,,lift coefficients; negative = towards the nearer wall

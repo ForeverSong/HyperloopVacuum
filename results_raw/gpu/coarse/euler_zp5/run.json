@@ -1,0 +1,11 @@
+{
+ "level": "coarse",
+ "case": "euler_zp5",
+ "steps": 107673,
+ "t_end": 0.6000000000000001,
+ "wall_s": 2073.1038147000363,
+ "cells": 384284,
+ "cell_steps_per_s": 19958967.2444778,
+ "gpu": "NVIDIA GeForce RTX 5090",
+ "peak_memory_GB": 0.9785208702087402
+}

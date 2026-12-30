@@ -1,0 +1,67 @@
+V,guideway,load,Kp_lo_kV,Kp_hi_kV,Kd_min_kVs
+100.0,beam,point,11.9,43.5,18.25
+100.0,beam,mean,11.9,42.9,18.5
+100.0,beam,local,11.9,42.9,18.5
+100.0,"shell, vacuum",point,11.9,47.5,16.75
+100.0,"shell, vacuum",mean,11.9,47.2,17.0
+100.0,"shell, vacuum",local,11.9,46.9,17.0
+200.0,beam,point,11.9,43.7,18.0
+200.0,beam,mean,11.9,43.0,18.25
+200.0,beam,local,11.9,43.0,18.25
+200.0,"shell, vacuum",point,11.9,55.4,15.25
+200.0,"shell, vacuum",mean,11.9,66.9,15.0
+200.0,"shell, vacuum",local,11.9,58.9,15.5
+300.0,beam,point,11.9,44.2,18.0
+300.0,beam,mean,11.9,43.3,18.25
+300.0,beam,local,11.9,43.3,18.25
+300.0,"shell, vacuum",point,11.9,200.0,8.25
+300.0,"shell, vacuum",mean,11.9,200.0,6.25
+300.0,"shell, vacuum",local,11.9,200.0,6.25
+400.0,beam,point,11.9,45.0,17.75
+400.0,beam,mean,11.9,43.8,18.0
+400.0,beam,local,11.9,43.8,18.0
+400.0,"shell, vacuum",point,11.9,200.0,5.75
+400.0,"shell, vacuum",mean,11.9,200.0,7.5
+400.0,"shell, vacuum",local,11.9,200.0,7.25
+450.0,beam,point,11.9,45.7,17.5
+450.0,beam,mean,11.9,44.2,18.0
+450.0,beam,local,11.9,44.2,18.0
+450.0,"shell, vacuum",point,11.9,200.0,6.25
+450.0,"shell, vacuum",mean,11.9,200.0,7.5
+450.0,"shell, vacuum",local,11.9,200.0,7.5
+500.0,beam,point,11.9,46.8,17.25
+500.0,beam,mean,11.9,44.8,17.75
+500.0,beam,local,11.9,44.8,17.75
+500.0,"shell, vacuum",point,11.9,200.0,5.5
+500.0,"shell, vacuum",mean,11.9,200.0,7.75
+500.0,"shell, vacuum",local,11.9,200.0,7.5
+525.0,beam,point,11.9,47.5,17.0
+525.0,beam,mean,11.9,45.2,17.75
+525.0,beam,local,11.9,45.1,17.75
+525.0,"shell, vacuum",point,11.9,200.0,6.25
+525.0,"shell, vacuum",mean,11.9,200.0,7.75
+525.0,"shell, vacuum",local,11.9,200.0,7.75
+550.0,beam,point,11.9,48.4,16.75
+550.0,beam,mean,11.9,45.7,17.5
+550.0,beam,local,11.9,45.6,17.5
+550.0,"shell, vacuum",point,11.9,200.0,13.75
+550.0,"shell, vacuum",mean,11.9,200.0,8.0
+550.0,"shell, vacuum",local,11.9,200.0,7.75
+575.0,beam,point,11.9,49.6,16.5
+575.0,beam,mean,11.9,46.4,17.25
+575.0,beam,local,11.9,46.3,17.25
+575.0,"shell, vacuum",point,nan,nan,33.5
+575.0,"shell, vacuum",mean,11.9,200.0,8.75
+575.0,"shell, vacuum",local,11.9,200.0,8.5
+600.0,beam,point,11.9,51.1,16.25
+600.0,beam,mean,11.9,47.2,17.25
+600.0,beam,local,11.9,47.1,17.25
+600.0,"shell, vacuum",point,nan,nan,nan
+600.0,"shell, vacuum",mean,11.9,200.0,9.25
+600.0,"shell, vacuum",local,11.9,200.0,8.75
+650.0,beam,point,11.9,56.3,15.75
+650.0,beam,mean,11.9,50.1,16.75
+650.0,beam,local,11.9,49.8,16.75
+650.0,"shell, vacuum",point,nan,nan,nan
+650.0,"shell, vacuum",mean,11.9,167.7,9.75
+650.0,"shell, vacuum",local,11.9,191.0,9.5

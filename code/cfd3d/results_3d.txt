@@ -1,0 +1,217 @@
+3D results, collected 2026-12-18 13:28 from /home/crow/hl3d
+
+== runs
+case                         physics       p limiter  maxCo  zs mm motion     status
+coarse/euler_osc             euler       100 Minmod     0.2   +0.0 multisine  finished
+coarse/euler_ref             euler       100 Minmod     0.2   +0.0 multisine ref finished
+coarse/euler_z0              euler       100 Minmod     0.2   +0.0 -          finished
+coarse/euler_zm5             euler       100 Minmod     0.2   -5.0 -          finished
+coarse/euler_zp5             euler       100 Minmod     0.2   +5.0 -          finished
+coarse/lam100_zm5            laminar     100 vanLeer    0.3   -5.0 -          finished
+coarse/lam100_zp5            laminar     100 vanLeer    0.3   +5.0 -          finished
+coarse/lamM_zm5              laminar     100 Minmod     0.2   -5.0 -          finished
+coarse/lamM_zp5              laminar     100 Minmod     0.2   +5.0 -          finished
+coarse/v100T_zm5             euler       100 Minmod     0.2   -5.0 -          finished
+coarse/v100T_zp5             euler       100 Minmod     0.2   +5.0 -          finished
+coarse/v100_zm5              euler       100 Minmod     0.2   -5.0 -          finished
+coarse/v100_zp5              euler       100 Minmod     0.2   +5.0 -          finished
+coarse/v200_zm5              euler       100 Minmod     0.2   -5.0 -          finished
+coarse/v200_zp5              euler       100 Minmod     0.2   +5.0 -          finished
+medium/euler_osc             euler       100 Minmod     0.2   +0.0 multisine  finished
+medium/euler_ref             euler       100 Minmod     0.2   +0.0 multisine ref finished
+medium/euler_z0              euler       100 Minmod     0.2   +0.0 -          finished
+medium/euler_zm5             euler       100 Minmod     0.2   -5.0 -          finished
+medium/euler_zp5             euler       100 Minmod     0.2   +5.0 -          finished
+
+== static stiffness K = -dFz/dz (pairs +zs / -zs, same mesh level, physics and numerics)
+coarse euler p=100 Minmod maxCo 0.2 V=100 m/s, t_end 0.6 s: K/p = -0.7121 m, K/q = -11.985 m, window 0.500-0.600 s, drift 13.90%
+coarse euler p=100 Minmod maxCo 0.2 V=100 m/s, t_end 1.05 s: K/p = -0.7251 m, K/q = -12.203 m, window 0.950-1.050 s, drift 11.25%
+coarse euler p=100 Minmod maxCo 0.2 V=200 m/s, t_end 0.6 s: K/p = -1.7476 m, K/q = -7.353 m, window 0.500-0.600 s, drift 0.18%
+coarse euler p=100 Minmod maxCo 0.2: K/p = -3.3146 m, ROM -4.4356 m, 3D/ROM = 0.747, window 0.500-0.600 s, drift 0.74%; F0/p = 0.4061 m^2 (ROM 0.4894)
+coarse laminar p=100 Minmod maxCo 0.2: K/p = -3.3080 m, ROM -4.4304 m, 3D/ROM = 0.747, window 0.500-0.600 s, drift 0.50%
+coarse laminar p=100 vanLeer maxCo 0.3: K/p = -3.1770 m, ROM -4.4304 m, 3D/ROM = 0.717, window 0.500-0.600 s, drift 0.46%
+medium euler p=100 Minmod maxCo 0.2: K/p = -3.3301 m, ROM -4.4356 m, 3D/ROM = 0.751, window 0.500-0.600 s, drift 0.98%; F0/p = 0.4078 m^2 (ROM 0.4894)
+
+== forced heave (osc - ref): K/p [m] and C/p [m s] per frequency
+coarse euler Minmod maxCo 0.2, fit window 0.350-1.350 s
+ f [Hz]     K/p 3D    K/p ROM     C/p 3D    C/p ROM
+    2.0    -3.6519    -4.7295    0.02745    0.04308
+    3.0    -3.9473    -4.8787    0.03445    0.04775
+    5.0    -4.9113    -5.8227    0.03847    0.04957
+    7.0    -6.2560    -7.1492    0.03825    0.05094
+   10.0    -9.2373   -10.0237    0.04039    0.05253
+   14.0   -15.2544   -15.7195    0.04475    0.05555
+   20.0   -29.9478   -29.2784    0.05239    0.06428
+   28.0   -59.0267   -58.4277    0.07437    0.09057
+   40.0  -156.3657  -153.1576    0.10517    0.17930
+medium euler Minmod maxCo 0.2, fit window 0.350-1.350 s
+ f [Hz]     K/p 3D    K/p ROM     C/p 3D    C/p ROM
+    2.0    -3.6947    -4.7295    0.02285    0.04308
+    3.0    -3.9850    -4.8787    0.02981    0.04775
+    5.0    -4.9441    -5.8227    0.03365    0.04957
+    7.0    -6.2801    -7.1492    0.03348    0.05094
+   10.0    -9.2524   -10.0237    0.03557    0.05253
+   14.0   -15.2299   -15.7195    0.03992    0.05555
+   20.0   -30.0209   -29.2784    0.04717    0.06428
+   28.0   -58.7290   -58.4277    0.06877    0.09057
+   40.0  -155.1902  -153.1576    0.09345    0.17930
+
+== summaries of finished runs
+case /home/crow/hl3d/coarse/euler_osc: euler, p = 100 Pa, zs = +0.00 mm, motion = multisine
+  last time 1.4000 s of 1.4 s
+  Fz mean [1.30, 1.40] s = 40.975 N  (Fz/p = 0.40975 m^2, drift +3.45e-03 m^2; ROM F0/p = 0.4894 at zs = 0)
+  drag 314.3 N (drag/p = 3.143 m^2)
+  shock at x = -262.0 m, speed relative to pod 170.6 m/s (1D theory 170.4 m/s)
+  pressure at x = -1 m: p/p_tube = 2.0282 (ROM 2.0265, 1D theory 2.0246)
+  cost: 251376 steps, 384284 cells, 63101 s wall on 16 ranks = 10.45 core-us per cell and step
+case /home/crow/hl3d/coarse/euler_ref: euler, p = 100 Pa, zs = +0.00 mm, motion = multisine (ref)
+  last time 1.4000 s of 1.4 s
+  Fz mean [1.30, 1.40] s = 40.593 N  (Fz/p = 0.40593 m^2, drift +6.75e-05 m^2; ROM F0/p = 0.4894 at zs = 0)
+  drag 314.25 N (drag/p = 3.1425 m^2)
+  shock at x = -262.0 m, speed relative to pod 170.6 m/s (1D theory 170.4 m/s)
+  pressure at x = -1 m: p/p_tube = 2.0282 (ROM 2.0265, 1D theory 2.0246)
+  cost: 251381 steps, 384284 cells, 58089 s wall on 16 ranks = 9.62 core-us per cell and step
+case /home/crow/hl3d/coarse/euler_z0: euler, p = 100 Pa, zs = +0.00 mm, motion = none
+  last time 0.6000 s of 0.6 s
+  Fz mean [0.50, 0.60] s = 40.612 N  (Fz/p = 0.40612 m^2, drift -4.55e-05 m^2; ROM F0/p = 0.4894 at zs = 0)
+  drag 314.45 N (drag/p = 3.1445 m^2)
+  shock at x = -126.0 m, speed relative to pod 166.4 m/s (1D theory 170.4 m/s)
+  pressure at x = -1 m: p/p_tube = 2.0292 (ROM 2.0265, 1D theory 2.0246)
+  cost: 107755 steps, 384284 cells, 13503 s wall on 16 ranks = 5.22 core-us per cell and step
+case /home/crow/hl3d/coarse/euler_zm5: euler, p = 100 Pa, zs = -5.00 mm, motion = none
+  last time 0.6000 s of 0.6 s
+  Fz mean [0.50, 0.60] s = 38.965 N  (Fz/p = 0.38965 m^2, drift +6.96e-05 m^2; ROM F0/p = 0.4894 at zs = 0)
+  drag 314.25 N (drag/p = 3.1425 m^2)
+  shock at x = -126.0 m, speed relative to pod 166.4 m/s (1D theory 170.4 m/s)
+  pressure at x = -1 m: p/p_tube = 2.0291 (ROM 2.0265, 1D theory 2.0246)
+  cost: 107834 steps, 384284 cells, 12939 s wall on 16 ranks = 5.00 core-us per cell and step
+case /home/crow/hl3d/coarse/euler_zp5: euler, p = 100 Pa, zs = +5.00 mm, motion = none
+  last time 0.6000 s of 0.6 s
+  Fz mean [0.50, 0.60] s = 42.279 N  (Fz/p = 0.42279 m^2, drift -1.76e-04 m^2; ROM F0/p = 0.4894 at zs = 0)
+  drag 314.66 N (drag/p = 3.1466 m^2)
+  shock at x = -126.0 m, speed relative to pod 166.4 m/s (1D theory 170.4 m/s)
+  pressure at x = -1 m: p/p_tube = 2.0293 (ROM 2.0265, 1D theory 2.0246)
+  cost: 107673 steps, 384284 cells, 13960 s wall on 16 ranks = 5.40 core-us per cell and step
+case /home/crow/hl3d/coarse/lam100_zm5: laminar, p = 100 Pa, zs = -5.00 mm, motion = none
+  last time 0.6000 s of 0.6 s
+  Fz mean [0.50, 0.60] s = 39.725 N  (Fz/p = 0.39725 m^2, drift -5.77e-03 m^2; ROM F0/p = 0.4903 at zs = 0)
+  drag 385.4 N (drag/p = 3.854 m^2)
+  shock at x = -122.0 m, speed relative to pod 157.7 m/s (1D theory 170.4 m/s)
+  pressure at x = -1 m: p/p_tube = 2.2372 (ROM 2.0589, 1D theory 2.0246)
+  cost: 70210 steps, 384284 cells, 10637 s wall on 16 ranks = 6.31 core-us per cell and step
+case /home/crow/hl3d/coarse/lam100_zp5: laminar, p = 100 Pa, zs = +5.00 mm, motion = none
+  last time 0.6000 s of 0.6 s
+  Fz mean [0.50, 0.60] s = 42.902 N  (Fz/p = 0.42902 m^2, drift -5.92e-03 m^2; ROM F0/p = 0.4903 at zs = 0)
+  drag 385.74 N (drag/p = 3.8574 m^2)
+  shock at x = -122.0 m, speed relative to pod 157.7 m/s (1D theory 170.4 m/s)
+  pressure at x = -1 m: p/p_tube = 2.2373 (ROM 2.0589, 1D theory 2.0246)
+  cost: 70112 steps, 384284 cells, 10759 s wall on 16 ranks = 6.39 core-us per cell and step
+case /home/crow/hl3d/coarse/lamM_zm5: laminar, p = 100 Pa, zs = -5.00 mm, motion = none
+  last time 0.6000 s of 0.6 s
+  Fz mean [0.50, 0.60] s = 40.612 N  (Fz/p = 0.40612 m^2, drift +1.97e-03 m^2; ROM F0/p = 0.4903 at zs = 0)
+  drag 398.57 N (drag/p = 3.9857 m^2)
+  shock at x = -120.0 m, speed relative to pod 156.3 m/s (1D theory 170.4 m/s)
+  pressure at x = -1 m: p/p_tube = 2.2707 (ROM 2.0589, 1D theory 2.0246)
+  cost: 108889 steps, 384284 cells, 16526 s wall on 16 ranks = 6.32 core-us per cell and step
+case /home/crow/hl3d/coarse/lamM_zp5: laminar, p = 100 Pa, zs = +5.00 mm, motion = none
+  last time 0.6000 s of 0.6 s
+  Fz mean [0.50, 0.60] s = 43.919 N  (Fz/p = 0.43919 m^2, drift +2.13e-03 m^2; ROM F0/p = 0.4903 at zs = 0)
+  drag 398.99 N (drag/p = 3.9899 m^2)
+  shock at x = -120.0 m, speed relative to pod 156.4 m/s (1D theory 170.4 m/s)
+  pressure at x = -1 m: p/p_tube = 2.2708 (ROM 2.0589, 1D theory 2.0246)
+  cost: 108719 steps, 384284 cells, 16566 s wall on 16 ranks = 6.34 core-us per cell and step
+case /home/crow/hl3d/coarse/v100T_zm5: euler, p = 100 Pa, zs = -5.00 mm, motion = none
+  last time 1.0500 s of 1.05 s
+  Fz mean [0.95, 1.05] s = 8.2935 N  (Fz/p = 0.082935 m^2, drift +4.11e-04 m^2; ROM F0/p = 0.4894 at zs = 0)
+  drag 1.2182 N (drag/p = 0.012182 m^2)
+  shock at x = -294.0 m, speed relative to pod -0.0 m/s (1D theory 243.2 m/s)
+  pressure at x = -1 m: p/p_tube = 1.0026 (ROM 2.0265, 1D theory 1.0000)
+  cost: 167436 steps, 384284 cells, 18487 s wall on 16 ranks = 4.60 core-us per cell and step
+case /home/crow/hl3d/coarse/v100T_zp5: euler, p = 100 Pa, zs = +5.00 mm, motion = none
+  last time 1.0500 s of 1.05 s
+  Fz mean [0.95, 1.05] s = 9.0188 N  (Fz/p = 0.090188 m^2, drift -4.01e-04 m^2; ROM F0/p = 0.4894 at zs = 0)
+  drag 1.2187 N (drag/p = 0.012187 m^2)
+  shock at x = -294.0 m, speed relative to pod 0.0 m/s (1D theory 243.2 m/s)
+  pressure at x = -1 m: p/p_tube = 1.0026 (ROM 2.0265, 1D theory 1.0000)
+  cost: 167167 steps, 384284 cells, 18582 s wall on 16 ranks = 4.63 core-us per cell and step
+case /home/crow/hl3d/coarse/v100_zm5: euler, p = 100 Pa, zs = -5.00 mm, motion = none
+  last time 0.6000 s of 0.6 s
+  Fz mean [0.50, 0.60] s = 8.214 N  (Fz/p = 0.08214 m^2, drift -1.18e-04 m^2; ROM F0/p = 0.4894 at zs = 0)
+  drag 2.0223 N (drag/p = 0.020223 m^2)
+  shock at x = -294.0 m, speed relative to pod -0.0 m/s (1D theory 243.2 m/s)
+  pressure at x = -1 m: p/p_tube = 1.0051 (ROM 2.0265, 1D theory 1.0000)
+  cost: 95497 steps, 384284 cells, 10553 s wall on 16 ranks = 4.60 core-us per cell and step
+case /home/crow/hl3d/coarse/v100_zp5: euler, p = 100 Pa, zs = +5.00 mm, motion = none
+  last time 0.6000 s of 0.6 s
+  Fz mean [0.50, 0.60] s = 8.9263 N  (Fz/p = 0.089263 m^2, drift +8.76e-04 m^2; ROM F0/p = 0.4894 at zs = 0)
+  drag 2.0232 N (drag/p = 0.020232 m^2)
+  shock at x = -294.0 m, speed relative to pod 0.0 m/s (1D theory 243.2 m/s)
+  pressure at x = -1 m: p/p_tube = 1.0050 (ROM 2.0265, 1D theory 1.0000)
+  cost: 95342 steps, 384284 cells, 10432 s wall on 16 ranks = 4.56 core-us per cell and step
+case /home/crow/hl3d/coarse/v200_zm5: euler, p = 100 Pa, zs = -5.00 mm, motion = none
+  last time 0.6000 s of 0.6 s
+  Fz mean [0.50, 0.60] s = 20.472 N  (Fz/p = 0.20472 m^2, drift +6.87e-04 m^2; ROM F0/p = 0.4894 at zs = 0)
+  drag 181.77 N (drag/p = 1.8177 m^2)
+  shock at x = -146.0 m, speed relative to pod 201.4 m/s (1D theory 201.1 m/s)
+  pressure at x = -1 m: p/p_tube = 1.4304 (ROM 2.0265, 1D theory 1.4264)
+  cost: 101914 steps, 384284 cells, 11222 s wall on 16 ranks = 4.58 core-us per cell and step
+case /home/crow/hl3d/coarse/v200_zp5: euler, p = 100 Pa, zs = +5.00 mm, motion = none
+  last time 0.6000 s of 0.6 s
+  Fz mean [0.50, 0.60] s = 22.22 N  (Fz/p = 0.2222 m^2, drift +7.19e-04 m^2; ROM F0/p = 0.4894 at zs = 0)
+  drag 181.8 N (drag/p = 1.818 m^2)
+  shock at x = -146.0 m, speed relative to pod 201.4 m/s (1D theory 201.1 m/s)
+  pressure at x = -1 m: p/p_tube = 1.4305 (ROM 2.0265, 1D theory 1.4264)
+  cost: 101761 steps, 384284 cells, 11494 s wall on 16 ranks = 4.70 core-us per cell and step
+case /home/crow/hl3d/medium/euler_osc: euler, p = 100 Pa, zs = +0.00 mm, motion = multisine
+  last time 1.4000 s of 1.4 s
+  Fz mean [1.30, 1.40] s = 41.169 N  (Fz/p = 0.41169 m^2, drift +3.86e-03 m^2; ROM F0/p = 0.4894 at zs = 0)
+  drag 313.81 N (drag/p = 3.1381 m^2)
+  shock at x = -260.0 m, speed relative to pod 170.3 m/s (1D theory 170.4 m/s)
+  pressure at x = -1 m: p/p_tube = 2.0277 (ROM 2.0265, 1D theory 2.0246)
+  cost: 372199 steps, 1010683 cells, 293509 s wall on 16 ranks = 12.48 core-us per cell and step
+case /home/crow/hl3d/medium/euler_ref: euler, p = 100 Pa, zs = +0.00 mm, motion = multisine (ref)
+  last time 1.4000 s of 1.4 s
+  Fz mean [1.30, 1.40] s = 40.775 N  (Fz/p = 0.40775 m^2, drift +7.56e-05 m^2; ROM F0/p = 0.4894 at zs = 0)
+  drag 313.76 N (drag/p = 3.1376 m^2)
+  shock at x = -260.0 m, speed relative to pod 170.3 m/s (1D theory 170.4 m/s)
+  pressure at x = -1 m: p/p_tube = 2.0277 (ROM 2.0265, 1D theory 2.0246)
+  cost: 384059 steps, 1010683 cells, 179628 s wall on 16 ranks = 7.40 core-us per cell and step
+case /home/crow/hl3d/medium/euler_z0: euler, p = 100 Pa, zs = +0.00 mm, motion = none
+  last time 0.6000 s of 0.6 s
+  Fz mean [0.50, 0.60] s = 40.778 N  (Fz/p = 0.40778 m^2, drift -1.81e-04 m^2; ROM F0/p = 0.4894 at zs = 0)
+  drag 313.9 N (drag/p = 3.139 m^2)
+  shock at x = -124.0 m, speed relative to pod 166.2 m/s (1D theory 170.4 m/s)
+  pressure at x = -1 m: p/p_tube = 2.0286 (ROM 2.0265, 1D theory 2.0246)
+  cost: 164583 steps, 1010683 cells, 18305 s wall on 16 ranks = 1.76 core-us per cell and step
+case /home/crow/hl3d/medium/euler_zm5: euler, p = 100 Pa, zs = -5.00 mm, motion = none
+  last time 0.6000 s of 0.6 s
+  Fz mean [0.50, 0.60] s = 39.125 N  (Fz/p = 0.39125 m^2, drift -3.09e-05 m^2; ROM F0/p = 0.4894 at zs = 0)
+  drag 313.69 N (drag/p = 3.1369 m^2)
+  shock at x = -124.0 m, speed relative to pod 166.2 m/s (1D theory 170.4 m/s)
+  pressure at x = -1 m: p/p_tube = 2.0285 (ROM 2.0265, 1D theory 2.0246)
+  cost: 159223 steps, 1010683 cells, 64864 s wall on 16 ranks = 6.45 core-us per cell and step
+case /home/crow/hl3d/medium/euler_zp5: euler, p = 100 Pa, zs = +5.00 mm, motion = none
+  last time 0.6000 s of 0.6 s
+  Fz mean [0.50, 0.60] s = 42.455 N  (Fz/p = 0.42455 m^2, drift -3.58e-04 m^2; ROM F0/p = 0.4894 at zs = 0)
+  drag 314.12 N (drag/p = 3.1412 m^2)
+  shock at x = -124.0 m, speed relative to pod 166.2 m/s (1D theory 170.4 m/s)
+  pressure at x = -1 m: p/p_tube = 2.0287 (ROM 2.0265, 1D theory 2.0246)
+  cost: 159336 steps, 1010683 cells, 62798 s wall on 16 ranks = 6.24 core-us per cell and step
+
+== pod-surface exports (/mnt/c/path/to/HyperloopVacuum/code/cfd3d/exports)
+coarse/euler_z0: up to date
+coarse/euler_zm5: up to date
+coarse/euler_zp5: up to date
+coarse/lam100_zm5: up to date
+coarse/lam100_zp5: up to date
+coarse/lamM_zm5: up to date
+coarse/lamM_zp5: up to date
+coarse/v100T_zm5: up to date
+coarse/v100T_zp5: up to date
+coarse/v100_zm5: up to date
+coarse/v100_zp5: up to date
+coarse/v200_zm5: up to date
+coarse/v200_zp5: up to date
+medium/euler_z0: up to date
+medium/euler_zm5: up to date
+medium/euler_zp5: up to date
