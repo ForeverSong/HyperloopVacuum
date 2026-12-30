@@ -3,7 +3,7 @@
 Code and processed data of the paper
 
 > B.-R. Peng and Y.-G. Wu, *Levitation stability of a hyperloop vehicle in a flexible, partially evacuated tube:
-> shell ovalisation and choked-gap aerodynamics* (submitted).
+> shell ovalisation and choked-gap aerodynamics*.
 
 The paper asks what a thin tube wall and the residual air in the tube do to the levitation stability of an
 electromagnetically suspended (EMS) vehicle. Both enter one characteristic equation of the controlled vehicle
